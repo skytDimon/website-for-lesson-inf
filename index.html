@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vlad Belyaev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Vlad Belyaev</div>
+            <ul class="nav-links">
+                <li><a href="#catalog">Каталог</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img class="hero-img" src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?w=1920" alt="">
+        <div class="hero-overlay">
+            <h1>Бизнес-авиация премиум-класса</h1>
+            <p>Эксклюзивные самолеты для вашего комфорта</p>
+            <a href="#catalog" class="btn">Смотреть каталог</a>
+        </div>
+    </section>
+
+    <section id="catalog" class="catalog">
+        <h2>Доступные самолеты</h2>
+        <div class="aircraft-grid" id="aircraftGrid"></div>
+    </section>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
